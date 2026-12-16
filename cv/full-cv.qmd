@@ -31,7 +31,8 @@ Licensed Mental Health Counselor (LMHC) and Clinical Specialist at Protocall Ser
 
 # Licensure
 
-- Licensed Mental Health Counselor (LMHC), New Mexico \vspace{3mm}
+- Licensed Mental Health Counselor (LMHC), New Mexico
+  - License No. CTB-2026-0915, issued October 20, 2026 \vspace{3mm}
 
 \hrule
 
@@ -70,7 +71,7 @@ _Counseling ABQ_
 
 Counseling Intern \hfill January-August, 2024
 
-- **Responsibilities**: Provided comprehensive biopsychosocial intake assessments for new clients to the practice and diagnostic consultation to their ongoing therapists; provided ongoing teletherapy counseling for clients working on depression, ADHD, and mandated anger management treatment.
+- **Responsibilities**: Provided comprehensive biopsychosocial intake assessments for new clients to the practice and diagnostic consultation to their ongoing therapists; provided ongoing counseling for clients working on depression, ADHD, and mandated anger management treatment.
 - **Supervisor**: Denise Decker, LMSW
 
 \hrule
@@ -87,8 +88,8 @@ _Protocall Services_
 
 \begin{itemize}
 \item[] Clinical Specialist \hfill 2026-present
-\item[] \hspace{5mm} \textit{Previously:} Crisis and Access Specialist \hfill January 2025-2026
 \item[] \hspace{5mm} \textit{Responsibilities:} Providing crisis triage, intervention, and referral services via phone and chat/text for Protocall's business partners, including New Mexico 988, the New Mexico Crisis and Access Line, and the National Suicide and Prevention Lifeline Backup Network. Assessed clients' needs and developed personalized safety plans; collaborated with law enforcement, medical professionals, and community resources to coordinate care and facilitate timely interventions.
+\item[] \hspace{5mm} \textit{Previously:} Crisis and Access Specialist \hfill January 2025-2026
 \item[] \hspace{5mm} \textit{Supervisor:} Patricia Bain
 \item[] \hspace{5mm} \textit{Special Projects:}
 \item[] \hspace{10mm} AI Prototrainer Alignment Project \hfill July 2026-present
@@ -139,7 +140,7 @@ _New Mexico Highlands University_
 \vspace{1mm}
 \begin{itemize}
 \item[] City Reporter \hfill Aug 2020 - May 2021
-\item[] \hspace{5mm} \textit{Responsibilities:} Covered city government and the North Central Regional Transit District, reporting on the pueblos of Ohkay Owingeh and Santa Clara (Kha'po Owingeh) to inform the public.
+\item[] \hspace{5mm} \textit{Responsibilities:} Covered city politics, council meetings, local events.
 \end{itemize}
 
 \vspace{3mm}
